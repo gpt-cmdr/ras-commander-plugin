@@ -10,7 +10,7 @@
         "ras-commander-contributing"
       ],
       "ref": "main",
-      "commit": "7693f655f81debf5b37665836b3ca55161694046"
+      "commit": "da386b8d05a450c5396c229d93751305c4cb581d"
     },
     {
       "id": "hms-commander",
@@ -21,7 +21,7 @@
         "hms-commander-contributing"
       ],
       "ref": "main",
-      "commit": "3c0e854d5bf0cc2e75d985557782d6647d21c0db",
+      "commit": "1cd5dc4ea254f5a4bb2be7ecd33e78c4aaaa1233",
       "release_generator_overrides": {
         "v0.4.0": "6ae3f61340e60ddd8b5b4c9bb9b1790147a56630"
       }

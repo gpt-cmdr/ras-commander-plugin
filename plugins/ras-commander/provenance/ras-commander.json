@@ -4,13 +4,13 @@
   "pypi_package": "ras-commander",
   "mcp_package": "ras-commander-mcp",
   "ref": "main",
-  "commit": "7693f655f81debf5b37665836b3ca55161694046",
+  "commit": "da386b8d05a450c5396c229d93751305c4cb581d",
   "generator": {
     "path": "scripts/agent_framework/build_plugin.py",
     "sha256": "e745a5edb91a3b02b5dd3fa273bcb84c55b7508852bff9be4eb510c5bf6c86e3",
-    "commit": "7693f655f81debf5b37665836b3ca55161694046"
+    "commit": "da386b8d05a450c5396c229d93751305c4cb581d"
   },
-  "package_json_sha256": "5b56bdb90d610e4b015d04671641bb077b0ae99d0abd86256d08c22adb10ba8a",
+  "package_json_sha256": "86040cbeef717d5a3f54fef26d1d64ff2863af09bf4353fa1c9ec6fcb785400d",
   "selection": {
     "library_default": [
       "ras-commander",
@@ -25,6 +25,8 @@
       "ras-cloud-native-export",
       "flood-science-research",
       "ras-terrain",
+      "taudem-fast",
+      "taudem-fast-validation",
       "ras-hms-integration",
       "ras-consequences"
     ],
@@ -47,7 +49,7 @@
   },
   "source_provenance": {
     "source_repository": "https://github.com/gpt-cmdr/ras-commander",
-    "package_configuration_sha256": "5b56bdb90d610e4b015d04671641bb077b0ae99d0abd86256d08c22adb10ba8a",
+    "package_configuration_sha256": "86040cbeef717d5a3f54fef26d1d64ff2863af09bf4353fa1c9ec6fcb785400d",
     "files": [
       {
         "source": ".claude/references/model-revisions/specification.md",
@@ -117,9 +119,9 @@
       },
       {
         "source": ".claude/skills/ras-commander-contributing/SKILL.md",
-        "source_sha256": "e48083f569c9caf1d761a2d020aa4dea903764c34aab84a729efb6ccbc71284f",
+        "source_sha256": "4a59219dd7b28f3482f21b66e5e581411b3583255c55c538dedb2c9ab63c0500",
         "packaged": "skills/ras-commander-contributing/SKILL.md",
-        "packaged_sha256": "ef074705eadf5a2ac21ab6f19b2a1a29acc02ec9893b82b42cd773d15a22bc9e"
+        "packaged_sha256": "d211e398b2095453bc3e505b02233b19afcb3a76cb7e3f0ee3018dcf1c1ed521"
       },
       {
         "source": ".claude/skills/ras-commander-contributing/references/contribution-checks.md",
@@ -129,9 +131,9 @@
       },
       {
         "source": ".claude/skills/ras-commander/SKILL.md",
-        "source_sha256": "5b4ab25213f7a492a715cfde00d968b81dcf746b5e3fbb70723c55d28bc5edc0",
+        "source_sha256": "206479a128b031452e7b98957b61c5820c792eba7d64e09cd29d95f87eb24847",
         "packaged": "skills/ras-commander/SKILL.md",
-        "packaged_sha256": "81d087efc438deb35a7527c2a9ddee4f6da102c2befcac160b0bb1687af8aec9"
+        "packaged_sha256": "90c5309ac332b5ffa8e76755193594939b2ea6900d61e82ee7c3ffb207fa19a3"
       },
       {
         "source": ".claude/skills/ras-consequences/SKILL.md",
@@ -207,15 +209,27 @@
       },
       {
         "source": ".claude/skills/ras-terrain/SKILL.md",
-        "source_sha256": "ad1c76a54ec728e495257cede349ee949d7fd7bc265f9dc9aea44920fe9d1f1f",
+        "source_sha256": "606e4cc9c0b0b6c0283f62b1acb6dabb308bc5ad76dc65abd470f6bc15ab3acc",
         "packaged": "skills/ras-terrain/SKILL.md",
-        "packaged_sha256": "7f71e982439e9f6a8b849ff1848de4fb7c12b96d658fbe21d9ad96892701f713"
+        "packaged_sha256": "d385dbd2973823b31f828891106f3de51e0201ee13e26277c3af99fcf809d9d6"
       },
       {
         "source": ".claude/skills/ras-terrain/references/workflows.md",
         "source_sha256": "d96e36449368d0dddae4ed01844b03cee99575706013d2893cb8e5647a4ec9fb",
         "packaged": "skills/ras-terrain/references/workflows.md",
         "packaged_sha256": "d96e36449368d0dddae4ed01844b03cee99575706013d2893cb8e5647a4ec9fb"
+      },
+      {
+        "source": ".claude/skills/taudem-fast-validation/SKILL.md",
+        "source_sha256": "4be8c8a76f0c8fdc51181f0a608ce25a51ab0546bcf339e812afd2ad9a495426",
+        "packaged": "skills/taudem-fast-validation/SKILL.md",
+        "packaged_sha256": "a75099c755e14b45e8883bff416d3300c6eb83e72e753f684364323b469f3b47"
+      },
+      {
+        "source": ".claude/skills/taudem-fast/SKILL.md",
+        "source_sha256": "375113481e9480179f440de51d96296c4477f213cf086c3fabf0fe51e4903f62",
+        "packaged": "skills/taudem-fast/SKILL.md",
+        "packaged_sha256": "f51f7287fbca096462782959eddd78914ba110e0158e314281dd13672f453a6a"
       }
     ]
   }
