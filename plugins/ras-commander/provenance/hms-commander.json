@@ -3,12 +3,12 @@
   "repository": "https://github.com/gpt-cmdr/hms-commander",
   "pypi_package": "hms-commander",
   "mcp_package": "hms-commander-mcp",
-  "ref": "v0.5.0",
-  "commit": "74a6fdcccdd3fe281194e00e78863efaf3e1ed3e",
+  "ref": "v0.6.1",
+  "commit": "77c65bdc554ae974d5e52826274f531ebe206098",
   "generator": {
     "path": "scripts/agent_framework/build_plugin.py",
     "sha256": "e745a5edb91a3b02b5dd3fa273bcb84c55b7508852bff9be4eb510c5bf6c86e3",
-    "commit": "74a6fdcccdd3fe281194e00e78863efaf3e1ed3e"
+    "commit": "77c65bdc554ae974d5e52826274f531ebe206098"
   },
   "package_json_sha256": "8e24bd3d9a03d774d5dfc79af4b28f19b7afd48302ff5654e49c30b61c936db7",
   "selection": {
@@ -59,9 +59,9 @@
       },
       {
         "source": ".claude/skills/hms-commander/SKILL.md",
-        "source_sha256": "b2dc1e6494f87697ecee94fbfcf5682b525df58ec28e041118524d2d4b55bb7c",
+        "source_sha256": "810c7f90b32b1e50d45a6a88f4f367120001a1c48b05d45bc39a2f914c9b2ce5",
         "packaged": "skills/hms-commander/SKILL.md",
-        "packaged_sha256": "bc561ed5389acc604ce7fa916e315da3db6545db50e450d313887d249381b887"
+        "packaged_sha256": "b016c02b738ac68c0f32b8bc56867aa1f723768e05dc73ecf06b6922044e4a1c"
       },
       {
         "source": ".claude/skills/hms-ras-integration/SKILL.md",
