@@ -93,7 +93,7 @@
     },
     {
       "path": "skills/ras-commander/SKILL.md",
-      "sha256": "d9513e8ec553ac0e31a9d12d8a6a5604f3db13b5630234b972540d4f14d8210f",
+      "sha256": "90c5309ac332b5ffa8e76755193594939b2ea6900d61e82ee7c3ffb207fa19a3",
       "library": "ras-commander"
     },
     {
@@ -158,12 +158,22 @@
     },
     {
       "path": "skills/ras-terrain/SKILL.md",
-      "sha256": "671f69c14ac475a026205b12dff96d77d13dd68244ed60d536098aa6bae7a133",
+      "sha256": "d385dbd2973823b31f828891106f3de51e0201ee13e26277c3af99fcf809d9d6",
       "library": "ras-commander"
     },
     {
       "path": "skills/ras-terrain/references/workflows.md",
       "sha256": "d96e36449368d0dddae4ed01844b03cee99575706013d2893cb8e5647a4ec9fb",
+      "library": "ras-commander"
+    },
+    {
+      "path": "skills/taudem-fast-validation/SKILL.md",
+      "sha256": "a75099c755e14b45e8883bff416d3300c6eb83e72e753f684364323b469f3b47",
+      "library": "ras-commander"
+    },
+    {
+      "path": "skills/taudem-fast/SKILL.md",
+      "sha256": "f51f7287fbca096462782959eddd78914ba110e0158e314281dd13672f453a6a",
       "library": "ras-commander"
     }
   ]
