@@ -3,12 +3,12 @@
   "repository": "https://github.com/gpt-cmdr/ras-commander",
   "pypi_package": "ras-commander",
   "mcp_package": "ras-commander-mcp",
-  "ref": "v0.127.0",
-  "commit": "a17f824d724ee0eb803532f420093c63a52f656b",
+  "ref": "v0.128.0",
+  "commit": "0c69a51de97d519dd0a87bdf52589a88d3ab8a29",
   "generator": {
     "path": "scripts/agent_framework/build_plugin.py",
     "sha256": "e745a5edb91a3b02b5dd3fa273bcb84c55b7508852bff9be4eb510c5bf6c86e3",
-    "commit": "a17f824d724ee0eb803532f420093c63a52f656b"
+    "commit": "0c69a51de97d519dd0a87bdf52589a88d3ab8a29"
   },
   "package_json_sha256": "86040cbeef717d5a3f54fef26d1d64ff2863af09bf4353fa1c9ec6fcb785400d",
   "selection": {
@@ -101,9 +101,9 @@
       },
       {
         "source": ".claude/skills/ras-boundary-conditions/references/workflow-evidence.md",
-        "source_sha256": "c60a55a964be4cdf7a4dde4fe42039e4f6339cba1daee806f9f45bd749328747",
+        "source_sha256": "6bda24e66be30d6227ba298cbe77b236f930c355cb09961baf72737a8ba758a7",
         "packaged": "skills/ras-boundary-conditions/references/workflow-evidence.md",
-        "packaged_sha256": "c60a55a964be4cdf7a4dde4fe42039e4f6339cba1daee806f9f45bd749328747"
+        "packaged_sha256": "6bda24e66be30d6227ba298cbe77b236f930c355cb09961baf72737a8ba758a7"
       },
       {
         "source": ".claude/skills/ras-cloud-native-export/SKILL.md",

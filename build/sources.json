@@ -9,8 +9,8 @@
       "contribution_skills": [
         "ras-commander-contributing"
       ],
-      "ref": "v0.127.0",
-      "commit": "a17f824d724ee0eb803532f420093c63a52f656b",
+      "ref": "v0.128.0",
+      "commit": "0c69a51de97d519dd0a87bdf52589a88d3ab8a29",
       "release": true
     },
     {
@@ -21,8 +21,8 @@
       "contribution_skills": [
         "hms-commander-contributing"
       ],
-      "ref": "v0.6.1",
-      "commit": "77c65bdc554ae974d5e52826274f531ebe206098",
+      "ref": "v0.7.0",
+      "commit": "0afda06d9a467c9b51ad1473fa6e5f078bb450a2",
       "release": true,
       "release_generator_overrides": {
         "v0.4.0": "6ae3f61340e60ddd8b5b4c9bb9b1790147a56630"
