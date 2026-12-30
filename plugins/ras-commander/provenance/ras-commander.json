@@ -3,12 +3,12 @@
   "repository": "https://github.com/gpt-cmdr/ras-commander",
   "pypi_package": "ras-commander",
   "mcp_package": "ras-commander-mcp",
-  "ref": "v0.128.0",
-  "commit": "0c69a51de97d519dd0a87bdf52589a88d3ab8a29",
+  "ref": "v0.129.0",
+  "commit": "a9e9e1c408e40efc9449bff2946c9372fe5c84f7",
   "generator": {
     "path": "scripts/agent_framework/build_plugin.py",
     "sha256": "e745a5edb91a3b02b5dd3fa273bcb84c55b7508852bff9be4eb510c5bf6c86e3",
-    "commit": "0c69a51de97d519dd0a87bdf52589a88d3ab8a29"
+    "commit": "a9e9e1c408e40efc9449bff2946c9372fe5c84f7"
   },
   "package_json_sha256": "86040cbeef717d5a3f54fef26d1d64ff2863af09bf4353fa1c9ec6fcb785400d",
   "selection": {
@@ -77,9 +77,9 @@
       },
       {
         "source": ".claude/skills/flood-science-research/references/study-examples.md",
-        "source_sha256": "85d20bf4a4e263ee5206269ce5a1932d2855ed9b787825d5f8ddf702a5888965",
+        "source_sha256": "117cbf0d69f58aa0065dc85486849f920d735c8c17bcbe7aa507bd1302932485",
         "packaged": "skills/flood-science-research/references/study-examples.md",
-        "packaged_sha256": "85d20bf4a4e263ee5206269ce5a1932d2855ed9b787825d5f8ddf702a5888965"
+        "packaged_sha256": "117cbf0d69f58aa0065dc85486849f920d735c8c17bcbe7aa507bd1302932485"
       },
       {
         "source": ".claude/skills/flood-science-research/references/task-template.md",
