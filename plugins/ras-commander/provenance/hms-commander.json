@@ -4,11 +4,11 @@
   "pypi_package": "hms-commander",
   "mcp_package": "hms-commander-mcp",
   "ref": "main",
-  "commit": "7f6cbc2b1dbf6eb01b80df291bed130f9472b0d7",
+  "commit": "68b54cc1cbc7efbb290be8e9c8860075680d7f6c",
   "generator": {
     "path": "scripts/agent_framework/build_plugin.py",
     "sha256": "e745a5edb91a3b02b5dd3fa273bcb84c55b7508852bff9be4eb510c5bf6c86e3",
-    "commit": "7f6cbc2b1dbf6eb01b80df291bed130f9472b0d7"
+    "commit": "68b54cc1cbc7efbb290be8e9c8860075680d7f6c"
   },
   "package_json_sha256": "8e24bd3d9a03d774d5dfc79af4b28f19b7afd48302ff5654e49c30b61c936db7",
   "selection": {
