@@ -93,7 +93,7 @@
     },
     {
       "path": "skills/ras-commander/SKILL.md",
-      "sha256": "90c5309ac332b5ffa8e76755193594939b2ea6900d61e82ee7c3ffb207fa19a3",
+      "sha256": "42603b99a2ce8c4704af7fde8e34f3d81cd31f19fc6f6c2a4f8792e17a245ce0",
       "library": "ras-commander"
     },
     {
@@ -154,6 +154,11 @@
     {
       "path": "skills/ras-meteorological-forcings/references/workflow-evidence.md",
       "sha256": "9719bdbf550195c9e755e801914c45d9300c10385b4f8e4ea3c324920e68760a",
+      "library": "ras-commander"
+    },
+    {
+      "path": "skills/ras-rust-engines/SKILL.md",
+      "sha256": "e4edb9cea278a4b170346ae813e5ce6a8398a6c3cba6b006b838f8a969057821",
       "library": "ras-commander"
     },
     {
