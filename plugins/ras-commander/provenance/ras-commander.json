@@ -3,14 +3,14 @@
   "repository": "https://github.com/gpt-cmdr/ras-commander",
   "pypi_package": "ras-commander",
   "mcp_package": "ras-commander-mcp",
-  "ref": "v0.129.0",
-  "commit": "a9e9e1c408e40efc9449bff2946c9372fe5c84f7",
+  "ref": "v0.130.0",
+  "commit": "941a4f7dffb80ac20b600e00f23645d6faa432be",
   "generator": {
     "path": "scripts/agent_framework/build_plugin.py",
     "sha256": "e745a5edb91a3b02b5dd3fa273bcb84c55b7508852bff9be4eb510c5bf6c86e3",
-    "commit": "a9e9e1c408e40efc9449bff2946c9372fe5c84f7"
+    "commit": "941a4f7dffb80ac20b600e00f23645d6faa432be"
   },
-  "package_json_sha256": "86040cbeef717d5a3f54fef26d1d64ff2863af09bf4353fa1c9ec6fcb785400d",
+  "package_json_sha256": "10339db88fa9461978a871cd6e06458c3a94397dfee70e88ec1d6d67711d70c4",
   "selection": {
     "library_default": [
       "ras-commander",
@@ -27,6 +27,7 @@
       "ras-terrain",
       "taudem-fast",
       "taudem-fast-validation",
+      "ras-rust-engines",
       "ras-hms-integration",
       "ras-consequences"
     ],
@@ -49,7 +50,7 @@
   },
   "source_provenance": {
     "source_repository": "https://github.com/gpt-cmdr/ras-commander",
-    "package_configuration_sha256": "86040cbeef717d5a3f54fef26d1d64ff2863af09bf4353fa1c9ec6fcb785400d",
+    "package_configuration_sha256": "10339db88fa9461978a871cd6e06458c3a94397dfee70e88ec1d6d67711d70c4",
     "files": [
       {
         "source": ".claude/references/model-revisions/specification.md",
@@ -131,9 +132,9 @@
       },
       {
         "source": ".claude/skills/ras-commander/SKILL.md",
-        "source_sha256": "206479a128b031452e7b98957b61c5820c792eba7d64e09cd29d95f87eb24847",
+        "source_sha256": "c91b82f33f485fe8c1f5c5ee9ac307fab601a1833dc2849c6e78d1e13a4c926b",
         "packaged": "skills/ras-commander/SKILL.md",
-        "packaged_sha256": "90c5309ac332b5ffa8e76755193594939b2ea6900d61e82ee7c3ffb207fa19a3"
+        "packaged_sha256": "42603b99a2ce8c4704af7fde8e34f3d81cd31f19fc6f6c2a4f8792e17a245ce0"
       },
       {
         "source": ".claude/skills/ras-consequences/SKILL.md",
@@ -206,6 +207,12 @@
         "source_sha256": "9719bdbf550195c9e755e801914c45d9300c10385b4f8e4ea3c324920e68760a",
         "packaged": "skills/ras-meteorological-forcings/references/workflow-evidence.md",
         "packaged_sha256": "9719bdbf550195c9e755e801914c45d9300c10385b4f8e4ea3c324920e68760a"
+      },
+      {
+        "source": ".claude/skills/ras-rust-engines/SKILL.md",
+        "source_sha256": "4e2dc3b9c1320aa555dfa5417bed85ee63e26c00161c62c1cef241c1b32d26e2",
+        "packaged": "skills/ras-rust-engines/SKILL.md",
+        "packaged_sha256": "e4edb9cea278a4b170346ae813e5ce6a8398a6c3cba6b006b838f8a969057821"
       },
       {
         "source": ".claude/skills/ras-terrain/SKILL.md",
